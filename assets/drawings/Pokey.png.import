@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://03ob5kn4jes4"
-path="res://.godot/imported/Sylvester.png-067d0e7c215e050c51d14408a2984c5a.ctex"
+uid="uid://c376hg45il7ay"
+path="res://.godot/imported/Pokey.png-53639588d37b2a7c5af464a2c0d84e36.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/drawings/Sylvester.png"
-dest_files=["res://.godot/imported/Sylvester.png-067d0e7c215e050c51d14408a2984c5a.ctex"]
+source_file="res://assets/drawings/Pokey.png"
+dest_files=["res://.godot/imported/Pokey.png-53639588d37b2a7c5af464a2c0d84e36.ctex"]
 
 [params]
 

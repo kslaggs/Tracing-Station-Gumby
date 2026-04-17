@@ -9,7 +9,7 @@ const LICENSE_FILE_PATH: String = "/usr/share/mime/packages/x-scheme-handler.xml
 var horizontal_flip: bool = true
 var in_menu: bool = true
 
-const TIMEOUT_SECONDS: float = 90.0
+const TIMEOUT_SECONDS: float = 180.0
 const WARNING_SECONDS: float = 10.0
 var inactivity_timer: float = 0.0
 var warning_shown: bool = false

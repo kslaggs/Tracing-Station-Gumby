@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj3k5sp8no15x"
-path="res://.godot/imported/Gumby5.png-9584f2e2234bdaba28c30b9049405727.ctex"
+uid="uid://cadnos2puekx7"
+path="res://.godot/imported/Gumby & Pokey.png-0b9fb6b11f7c275aa6aece5aab1352ba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Unused Assets/Gumby5.png"
-dest_files=["res://.godot/imported/Gumby5.png-9584f2e2234bdaba28c30b9049405727.ctex"]
+source_file="res://assets/drawings/Gumby & Pokey.png"
+dest_files=["res://.godot/imported/Gumby & Pokey.png-0b9fb6b11f7c275aa6aece5aab1352ba.ctex"]
 
 [params]
 

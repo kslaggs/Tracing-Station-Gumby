@@ -6,10 +6,11 @@ const DRAWINGS_PATH = "res://assets/drawings/"
 # Thumbnail resources - ADD NEW THUMBNAILS FOR DRAWINGS HERE OR ELSE THEY WONT EXPORT!
 # When adding a new drawing, add its thumbnail to this dictionary
 const THUMBNAIL_RESOURCES = {
-	"BugsBunny1": preload("res://assets/drawings/Bugs Bunny.png"),
-	"Sylvester": preload("res://assets/drawings/Sylvester.png"),
-	"DaffyDuck": preload("res://assets/drawings/DaffyDuck.png"),
-	"Wile E Coyte": preload("res://assets/drawings/Wile E Coyote.png"),
+	"Gumby 1": preload("res://assets/drawings/Gumby1.png"),
+	"Gumby 2": preload("res://assets/drawings/Gumby & Pokey.png"),
+	"Gumby 3": preload("res://assets/drawings/Gumby3.png"),
+	"Gumby 4": preload("res://assets/drawings/Pokey.png"),
+	"Gumby 5": preload("res://assets/drawings/Gumby5.png"),
 }
 
 # ===== EASY CUSTOMIZATION =====
