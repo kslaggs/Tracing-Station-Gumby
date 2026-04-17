@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b5ahu8nll6tr2"]
+
+[ext_resource type="Script" uid="uid://cwbwb8uvpq7a2" path="res://Main.gd" id="1_glv2v"]
+[ext_resource type="Script" uid="uid://kb2uhapgbfjw" path="res://MenuUI.gd" id="2_r0du0"]
+[ext_resource type="Script" uid="uid://la0tprc5tvh8" path="res://DrawingView.gd" id="3_cm0pq"]
+
+[node name="Main" type="Control" unique_id=1631649916]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_glv2v")
+
+[node name="MenuUI" type="Control" parent="." unique_id=1849050358]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_r0du0")
+
+[node name="DrawingView" type="Node2D" parent="." unique_id=749666361]
+script = ExtResource("3_cm0pq")
