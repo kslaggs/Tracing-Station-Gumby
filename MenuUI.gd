@@ -6,11 +6,11 @@ const DRAWINGS_PATH = "res://assets/drawings/"
 # Thumbnail resources - ADD NEW THUMBNAILS FOR DRAWINGS HERE OR ELSE THEY WONT EXPORT!
 # When adding a new drawing, add its thumbnail to this dictionary
 const THUMBNAIL_RESOURCES = {
-	"Gumby 1": preload("res://assets/drawings/Gumby1.png"),
-	"Gumby 2": preload("res://assets/drawings/Gumby & Pokey.png"),
-	"Gumby 3": preload("res://assets/drawings/Gumby3.png"),
-	"Gumby 4": preload("res://assets/drawings/Pokey.png"),
-	"Gumby 5": preload("res://assets/drawings/Gumby5.png"),
+	"Gumby 1": preload("res://assets/drawings/Gumby 1.png"),
+	"Gumby & Pokey": preload("res://assets/drawings/Gumby & Pokey.png"),
+	"Gumby 3": preload("res://assets/drawings/Gumby 3.png"),
+	"Pokey": preload("res://assets/drawings/Pokey.png"),
+	"Gumby 5": preload("res://assets/drawings/Gumby 5.png"),
 }
 
 # ===== EASY CUSTOMIZATION =====
@@ -50,23 +50,38 @@ func setup_ui() -> void:
 	title_label.size = Vector2(get_viewport_rect().size.x, 50)
 	add_child(title_label)
 	
+	title_label = Label.new()
+	title_label.text = "SELECT A DRAWING"
+	title_label.add_theme_font_size_override("font_size", 100)
+	title_label.add_theme_color_override("font_color", Color.WHITE)
+	title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	title_label.position = Vector2(0, 80)
+	title_label.size = Vector2(get_viewport_rect().size.x, 50)
+	add_child(title_label)
+	
 	drawing_name_label = Label.new()
-	drawing_name_label.add_theme_font_size_override("font_size", 80)
+	drawing_name_label.add_theme_font_size_override("font_size", 50)
 	drawing_name_label.add_theme_color_override("font_color", Color(0.8, 0.8, 0.8))
 	drawing_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	var viewport_size = get_viewport_rect().size
 	drawing_name_label.position = Vector2(0, viewport_size.y - 300)
-	drawing_name_label.size = Vector2(viewport_size.x, 40)
+	drawing_name_label.size = Vector2(viewport_size.x, 35)
 	add_child(drawing_name_label)
 	
 	var instructions = Label.new()
 	instructions.text = "← → to navigate  |  OK to Select  |  BACK to return to Menu"
-	instructions.add_theme_font_size_override("font_size", 60)
+	instructions.add_theme_font_size_override("font_size", 35)
 	instructions.add_theme_color_override("font_color", Color(0.5, 0.5, 0.5))
 	instructions.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	instructions.position = Vector2(0, viewport_size.y - 170)
 	instructions.size = Vector2(viewport_size.x, 30)
 	add_child(instructions)
+	
+	thumbnail_container = Control.new()
+	thumbnail_container.position = Vector2(-THUMBNAIL_SIZE.x, viewport_size.y / 2 - THUMBNAIL_SIZE.y / 2 - 20)
+	thumbnail_container.size = Vector2(viewport_size.x + THUMBNAIL_SIZE.x * 2, THUMBNAIL_SIZE.y + 40)
+	thumbnail_container.clip_contents = false
+	add_child(thumbnail_container)
 	
 	thumbnail_container = Control.new()
 	thumbnail_container.position = Vector2(-THUMBNAIL_SIZE.x, viewport_size.y / 2 - THUMBNAIL_SIZE.y / 2 - 20)

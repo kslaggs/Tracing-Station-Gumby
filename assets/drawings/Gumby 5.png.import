@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dj3k5sp8no15x"
-path="res://.godot/imported/Gumby5.png-6f1e13c9306b0bd11de797fe20a9b653.ctex"
+path="res://.godot/imported/Gumby 5.png-1a99f9018344f750bbba1fc66fd6bf98.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/drawings/Gumby5.png"
-dest_files=["res://.godot/imported/Gumby5.png-6f1e13c9306b0bd11de797fe20a9b653.ctex"]
+source_file="res://assets/drawings/Gumby 5.png"
+dest_files=["res://.godot/imported/Gumby 5.png-1a99f9018344f750bbba1fc66fd6bf98.ctex"]
 
 [params]
 
